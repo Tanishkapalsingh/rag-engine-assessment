@@ -1,0 +1,199 @@
+{
+  "summary": {
+    "total_queries": 3,
+    "top_k": 3,
+    "corpus_size": 10,
+    "avg_latency_a_ms": 0.25,
+    "avg_latency_b_ms": 0.18
+  },
+  "results": [
+    {
+      "query": "How does the system handle peak load?",
+      "expanded_query": "How does the system handle peak load? peak load traffic surge auto-scaling high concurrency request volume throughput capacity planning load balancing horizontal scaling replicas manage process orchestrate distribute route traffic requests platform distributed architecture microservices infrastructure cluster",
+      "strategy_a": {
+        "label": "Raw Vector Search",
+        "latency_ms": 0.43,
+        "results": [
+          {
+            "rank": 1,
+            "doc_id": "doc_001",
+            "score": 0.0898,
+            "text_preview": "Peak load management is a critical concern for distributed systems. Auto-scaling groups monitor CPU utilization and requ\u2026"
+          },
+          {
+            "rank": 2,
+            "doc_id": "doc_008",
+            "score": 0.086,
+            "text_preview": "Embedding models convert raw text into dense numeric vectors that capture semantic meaning. Models like sentence-transfo\u2026"
+          },
+          {
+            "rank": 3,
+            "doc_id": "doc_005",
+            "score": 0.0847,
+            "text_preview": "Query expansion improves retrieval recall by rewriting a short, ambiguous user query into a richer, embedding-friendly r\u2026"
+          }
+        ]
+      },
+      "strategy_b": {
+        "label": "AI-Enhanced Retrieval (Query Expansion)",
+        "latency_ms": 0.25,
+        "results": [
+          {
+            "rank": 1,
+            "doc_id": "doc_009",
+            "score": 0.1037,
+            "text_preview": "Fault tolerance in microservice architectures relies on retry logic with exponential back-off, idempotent API design, an\u2026"
+          },
+          {
+            "rank": 2,
+            "doc_id": "doc_010",
+            "score": 0.0602,
+            "text_preview": "Data sharding partitions large datasets across multiple storage nodes to distribute both storage and query load. Consist\u2026"
+          },
+          {
+            "rank": 3,
+            "doc_id": "doc_002",
+            "score": 0.0533,
+            "text_preview": "Horizontal scaling allows a platform to handle sudden traffic surges by adding more service instances behind a load bala\u2026"
+          }
+        ]
+      },
+      "analysis": {
+        "overlapping_docs": 0,
+        "unique_to_a": [
+          "doc_001",
+          "doc_005",
+          "doc_008"
+        ],
+        "unique_to_b": [
+          "doc_002",
+          "doc_009",
+          "doc_010"
+        ],
+        "top1_changed": true
+      }
+    },
+    {
+      "query": "What similarity metric is used for vector search and why?",
+      "expanded_query": "What similarity metric is used for vector search and why?",
+      "strategy_a": {
+        "label": "Raw Vector Search",
+        "latency_ms": 0.2,
+        "results": [
+          {
+            "rank": 1,
+            "doc_id": "doc_008",
+            "score": 0.1054,
+            "text_preview": "Embedding models convert raw text into dense numeric vectors that capture semantic meaning. Models like sentence-transfo\u2026"
+          },
+          {
+            "rank": 2,
+            "doc_id": "doc_009",
+            "score": 0.0468,
+            "text_preview": "Fault tolerance in microservice architectures relies on retry logic with exponential back-off, idempotent API design, an\u2026"
+          },
+          {
+            "rank": 3,
+            "doc_id": "doc_001",
+            "score": 0.0242,
+            "text_preview": "Peak load management is a critical concern for distributed systems. Auto-scaling groups monitor CPU utilization and requ\u2026"
+          }
+        ]
+      },
+      "strategy_b": {
+        "label": "AI-Enhanced Retrieval (Query Expansion)",
+        "latency_ms": 0.16,
+        "results": [
+          {
+            "rank": 1,
+            "doc_id": "doc_008",
+            "score": 0.1054,
+            "text_preview": "Embedding models convert raw text into dense numeric vectors that capture semantic meaning. Models like sentence-transfo\u2026"
+          },
+          {
+            "rank": 2,
+            "doc_id": "doc_009",
+            "score": 0.0468,
+            "text_preview": "Fault tolerance in microservice architectures relies on retry logic with exponential back-off, idempotent API design, an\u2026"
+          },
+          {
+            "rank": 3,
+            "doc_id": "doc_001",
+            "score": 0.0242,
+            "text_preview": "Peak load management is a critical concern for distributed systems. Auto-scaling groups monitor CPU utilization and requ\u2026"
+          }
+        ]
+      },
+      "analysis": {
+        "overlapping_docs": 3,
+        "unique_to_a": [],
+        "unique_to_b": [],
+        "top1_changed": false
+      }
+    },
+    {
+      "query": "How does query expansion improve retrieval quality?",
+      "expanded_query": "How does query expansion improve retrieval quality? fetch search lookup query semantic similarity vector nearest-neighbour",
+      "strategy_a": {
+        "label": "Raw Vector Search",
+        "latency_ms": 0.14,
+        "results": [
+          {
+            "rank": 1,
+            "doc_id": "doc_002",
+            "score": 0.0686,
+            "text_preview": "Horizontal scaling allows a platform to handle sudden traffic surges by adding more service instances behind a load bala\u2026"
+          },
+          {
+            "rank": 2,
+            "doc_id": "doc_005",
+            "score": 0.0571,
+            "text_preview": "Query expansion improves retrieval recall by rewriting a short, ambiguous user query into a richer, embedding-friendly r\u2026"
+          },
+          {
+            "rank": 3,
+            "doc_id": "doc_009",
+            "score": 0.0462,
+            "text_preview": "Fault tolerance in microservice architectures relies on retry logic with exponential back-off, idempotent API design, an\u2026"
+          }
+        ]
+      },
+      "strategy_b": {
+        "label": "AI-Enhanced Retrieval (Query Expansion)",
+        "latency_ms": 0.15,
+        "results": [
+          {
+            "rank": 1,
+            "doc_id": "doc_005",
+            "score": 0.0881,
+            "text_preview": "Query expansion improves retrieval recall by rewriting a short, ambiguous user query into a richer, embedding-friendly r\u2026"
+          },
+          {
+            "rank": 2,
+            "doc_id": "doc_004",
+            "score": 0.0822,
+            "text_preview": "Retrieval-Augmented Generation (RAG) pipelines combine a retriever and a generative language model. The retriever fetche\u2026"
+          },
+          {
+            "rank": 3,
+            "doc_id": "doc_003",
+            "score": 0.0437,
+            "text_preview": "The vector database stores high-dimensional embedding vectors and supports approximate nearest-neighbour (ANN) search vi\u2026"
+          }
+        ]
+      },
+      "analysis": {
+        "overlapping_docs": 1,
+        "unique_to_a": [
+          "doc_002",
+          "doc_009"
+        ],
+        "unique_to_b": [
+          "doc_003",
+          "doc_004"
+        ],
+        "top1_changed": true
+      }
+    }
+  ]
+}

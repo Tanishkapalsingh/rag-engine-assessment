@@ -1,0 +1,15 @@
+# Core (required)
+numpy>=1.24
+
+# Testing
+pytest>=7.0
+
+# Optional: real embedding model (drop-in for MockTextEmbeddingModel)
+# sentence-transformers>=2.2
+
+# Optional: production-grade ANN index (drop-in for NumpyVectorStore)
+# faiss-cpu>=1.7
+
+# Optional: GCP SDK (uncomment for real Vertex AI integration)
+# google-cloud-aiplatform>=1.38
+# vertexai>=1.38
